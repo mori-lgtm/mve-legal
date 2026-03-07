@@ -1,10 +1,163 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Mori Video Engine</title>
-<style>body{font-family:sans-serif;max-width:800px;margin:40px auto;padding:0 20px;color:#333}h1{color:#111}a{color:#0066cc}</style></head>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mori Video Engine - Automated Video Clip Creator</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1a1a2e;line-height:1.6}
+.hero{background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);color:#fff;padding:80px 20px;text-align:center}
+.hero h1{font-size:2.5rem;margin-bottom:16px;font-weight:700}
+.hero .tagline{font-size:1.2rem;opacity:.85;max-width:600px;margin:0 auto 32px}
+.badge{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);border-radius:20px;padding:6px 16px;font-size:.85rem;margin:4px}
+.container{max-width:960px;margin:0 auto;padding:0 20px}
+.section{padding:60px 20px}
+.section h2{font-size:1.8rem;margin-bottom:32px;text-align:center;color:#1a1a2e}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:24px}
+.feature-card{background:#f8f9ff;border-radius:12px;padding:28px;border:1px solid #e8e8f0}
+.feature-card h3{font-size:1.1rem;margin-bottom:8px;color:#302b63}
+.feature-card p{font-size:.95rem;color:#555}
+.how-it-works{background:#f4f4fb}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;margin-top:24px}
+.step{text-align:center;padding:24px}
+.step-num{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;background:#302b63;color:#fff;border-radius:50%;font-size:1.2rem;font-weight:700;margin-bottom:12px}
+.step h3{margin-bottom:8px;font-size:1rem}
+.step p{font-size:.9rem;color:#666}
+.platforms{text-align:center;padding:60px 20px;background:#fff}
+.platform-list{display:flex;justify-content:center;gap:32px;flex-wrap:wrap;margin-top:24px}
+.platform-item{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:.95rem;color:#555}
+.platform-icon{width:48px;height:48px;background:#302b63;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:1.1rem}
+.tech-stack{background:#f8f9ff;padding:40px 20px;text-align:center}
+.tech-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+.tech-tag{background:#e8e8f0;border-radius:6px;padding:6px 14px;font-size:.85rem;color:#444}
+footer{background:#1a1a2e;color:#ccc;padding:40px 20px;text-align:center}
+footer a{color:#8b8bdb;text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer .links{margin-bottom:16px}
+footer .links a{margin:0 12px}
+</style>
+</head>
 <body>
-<h1>Mori Video Engine</h1>
-<p>An automated video clip creation tool that detects highlights from live streams, edits clips with subtitles, and posts them to social media platforms including TikTok.</p>
-<ul><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="terms-of-service.html">Terms of Service</a></li></ul>
-<p>Contact: akikun.business01@gmail.com</p>
-</body></html>
+
+<section class="hero">
+  <div class="container">
+    <h1>Mori Video Engine</h1>
+    <p class="tagline">Automatically detect highlights from live streams, create clips with subtitles, and post to social media platforms.</p>
+    <div>
+      <span class="badge">Highlight Detection</span>
+      <span class="badge">Auto Subtitles</span>
+      <span class="badge">Multi-Platform Posting</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Features</h2>
+    <div class="features">
+      <div class="feature-card">
+        <h3>Highlight Detection</h3>
+        <p>Analyzes live stream chat activity and audio volume spikes to automatically identify the most engaging moments worth clipping.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Automatic Subtitles</h3>
+        <p>Generates accurate subtitles using speech recognition with speaker identification, supporting multiple languages including English and Japanese.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Smart Editing</h3>
+        <p>Automatically trims, resizes, and formats clips for each platform. Supports 16:9 for YouTube, 9:16 for TikTok Shorts, and optimized formats for X (Twitter).</p>
+      </div>
+      <div class="feature-card">
+        <h3>AI Metadata</h3>
+        <p>Generates optimized titles, descriptions, and tags using AI to maximize discoverability and engagement on each platform.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Thumbnail Generation</h3>
+        <p>Creates eye-catching thumbnails automatically from key frames with text overlays and branding elements.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Scheduled Posting</h3>
+        <p>Built-in scheduler monitors channels, processes new streams, and posts clips at optimal times throughout the day.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="how-it-works section">
+  <div class="container">
+    <h2>How It Works</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Monitor</h3>
+        <p>Watches live stream channels and detects when new streams are available for processing.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Detect</h3>
+        <p>Analyzes chat activity and audio to find highlight moments in the stream.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Clip & Edit</h3>
+        <p>Extracts clips, adds subtitles, resizes for target platforms, and generates metadata.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <h3>Post</h3>
+        <p>Uploads finished clips to TikTok, YouTube, and X with optimized titles and tags.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="platforms">
+  <div class="container">
+    <h2>Supported Platforms</h2>
+    <div class="platform-list">
+      <div class="platform-item">
+        <div class="platform-icon">YT</div>
+        YouTube
+      </div>
+      <div class="platform-item">
+        <div class="platform-icon">TT</div>
+        TikTok
+      </div>
+      <div class="platform-item">
+        <div class="platform-icon">X</div>
+        X (Twitter)
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tech-stack">
+  <div class="container">
+    <h2>Built With</h2>
+    <div class="tech-tags">
+      <span class="tech-tag">Python</span>
+      <span class="tech-tag">FFmpeg</span>
+      <span class="tech-tag">faster-whisper</span>
+      <span class="tech-tag">yt-dlp</span>
+      <span class="tech-tag">OpenAI API</span>
+      <span class="tech-tag">TikTok Content Posting API</span>
+      <span class="tech-tag">YouTube Data API v3</span>
+      <span class="tech-tag">APScheduler</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="links">
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-service.html">Terms of Service</a>
+    </div>
+    <p>Contact: <a href="mailto:akikun.business01@gmail.com">akikun.business01@gmail.com</a></p>
+    <p style="margin-top:12px;font-size:.85rem;opacity:.6">&copy; 2026 Mori Video Engine. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
